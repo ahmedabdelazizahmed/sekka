@@ -30,7 +30,7 @@ Students board from fixed pickup stops, pay per term and ride to Horus, Delta, N
 
 ## Live demo (opens in the browser, nothing to install)
 
-**Live demo: _add your Vercel link here_** — the whole company runs *inside the page*: the project's real SQL (row-level security, role-checked functions, planning, maintenance, automations) executes in Postgres compiled to WebAssembly (PGlite), so there is no server, every visitor gets a private fresh copy, and refreshing resets it. First visit downloads about 12 MB, then it is cached. Use the **Demo tour** button to jump between the student, driver and staff views.
+**Live demo: https://sekka-two.vercel.app** — the whole company runs *inside the page*: the project's real SQL (row-level security, role-checked functions, planning, maintenance, automations) executes in Postgres compiled to WebAssembly (PGlite), so there is no server, every visitor gets a private fresh copy, and refreshing resets it. First visit downloads about 12 MB, then it is cached. Use the **Demo tour** button to jump between the student, driver and staff views.
 
 How it is built: `npm run build:web-demo` snapshots the seeded database (`dev/build-snapshot.mjs`), and in the browser `src/demo/` loads it behind a small Supabase-compatible handler (`dev/mock-core.mjs`). The production app talks to a real Supabase project instead.
 
