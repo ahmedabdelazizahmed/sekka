@@ -28,6 +28,10 @@ Students board from fixed pickup stops, pay per term and ride to Horus, Delta, N
 5. **Daily owner report** — generated from the data, queued once a day, never twice.
 6. **Confidential-data protection** — see [SECURITY.md](SECURITY.md): row-level security with no API policies, access only through role-checked functions, masked phones for the dispatcher, rate-limited student verification, private tokens, and an audit log.
 
+
+https://github.com/user-attachments/assets/8222c463-ade3-4b52-a9ba-65d76f75a0ef
+
+
 ## Live demo (opens in the browser, nothing to install)
 
 **Live demo: https://sekka-two.vercel.app** — the whole company runs *inside the page*: the project's real SQL (row-level security, role-checked functions, planning, maintenance, automations) executes in Postgres compiled to WebAssembly (PGlite), so there is no server, every visitor gets a private fresh copy, and refreshing resets it. First visit downloads about 12 MB, then it is cached. Use the **Demo tour** button to jump between the student, driver and staff views.
